@@ -1,0 +1,42 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #07111f;
+  margin: 0;
+  min-width: 320px;
+}
+
+a {
+  color: inherit;
+}
+
+.section-heading {
+  margin-bottom: 2rem;
+  max-width: 780px;
+
+  span {
+    color: #06b6d4;
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 900;
+    letter-spacing: 0.14em;
+    margin-bottom: 0.8rem;
+    text-transform: uppercase;
+  }
+
+  p {
+    color: #94a3b8;
+    font-size: 1.05rem;
+    line-height: 1.8;
+  }
+}
+
+.kodigo-page {
+  overflow: hidden;
+}

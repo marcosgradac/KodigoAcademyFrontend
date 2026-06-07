@@ -1,0 +1,121 @@
+.course-detail {
+  min-height: 75vh;
+  padding: 3rem 0;
+
+  &--loading {
+    padding-top: 6rem;
+  }
+
+  &__image {
+    align-items: flex-start;
+    background-position: center;
+    background-size: cover;
+    border: 1px solid rgba(148, 163, 184, 0.13);
+    border-radius: 32px !important;
+    display: flex;
+    min-height: 520px;
+    padding: 1.5rem;
+    position: relative;
+    overflow: hidden;
+
+    &::after {
+      background: linear-gradient(180deg, rgba(7, 17, 31, 0.1), rgba(7, 17, 31, 0.55));
+      content: '';
+      inset: 0;
+      pointer-events: none;
+      position: absolute;
+    }
+  }
+
+  &__side,
+  &__content,
+  &__notice {
+    background: rgba(17, 28, 46, 0.92) !important;
+    border: 1px solid rgba(148, 163, 184, 0.14);
+    border-radius: 32px !important;
+    height: 100%;
+    padding: 2rem;
+  }
+
+  &__side {
+    display: flex;
+    flex-direction: column;
+    gap: 1.1rem;
+
+    h1 {
+      font-size: clamp(2.5rem, 4.5vw, 4.5rem);
+      line-height: 0.94;
+    }
+
+    p {
+      line-height: 1.8;
+    }
+  }
+
+  &__level {
+    align-self: flex-start;
+    background: rgba(124, 58, 237, 0.18) !important;
+    color: #ddd6fe !important;
+    font-weight: 900;
+  }
+
+  &__price {
+    background: rgba(255, 255, 255, 0.06);
+    border-radius: 22px;
+    display: grid;
+    gap: 0.4rem;
+    margin: 0.4rem 0;
+    padding: 1rem;
+
+    span {
+      color: #94a3b8;
+      font-weight: 800;
+    }
+
+    strong {
+      font-size: 1.15rem;
+    }
+  }
+
+  &__content {
+    h3,
+    h4 {
+      margin-bottom: 1rem;
+    }
+
+    h4 {
+      margin-top: 2rem;
+    }
+
+    p {
+      font-size: 1.03rem;
+      line-height: 1.85;
+    }
+  }
+
+  &__points {
+    display: grid;
+    gap: 0.8rem;
+
+    span {
+      align-items: center;
+      color: #e2e8f0;
+      display: flex;
+      font-weight: 800;
+      gap: 0.65rem;
+    }
+
+    svg {
+      color: #06b6d4;
+    }
+  }
+
+  &__notice {
+    height: auto;
+
+    p {
+      line-height: 1.8;
+      margin-top: 0.8rem;
+    }
+  }
+}

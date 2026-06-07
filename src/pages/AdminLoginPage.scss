@@ -1,0 +1,47 @@
+.admin-login {
+  align-items: center;
+  background: radial-gradient(circle at 15% 15%, rgba(124, 58, 237, 0.28), transparent 32%), #07111f;
+  display: grid;
+  gap: 3rem;
+  grid-template-columns: 1.15fr 0.85fr;
+  min-height: 100vh;
+  padding: 3rem clamp(1.2rem, 5vw, 6rem);
+
+  &__brand {
+    max-width: 780px;
+
+    h1 {
+      font-size: clamp(3rem, 7vw, 6.2rem);
+      line-height: 0.92;
+      margin: 2rem 0 1.2rem;
+    }
+
+    p {
+      color: #cbd5e1;
+      font-size: 1.12rem;
+      line-height: 1.8;
+    }
+  }
+
+  &__form {
+    background: rgba(17, 28, 46, 0.92) !important;
+    border: 1px solid rgba(148, 163, 184, 0.14);
+    border-radius: 32px !important;
+    display: grid;
+    gap: 1.1rem;
+    padding: 2rem;
+  }
+
+  &__hint {
+    background: rgba(255, 255, 255, 0.06);
+    border-radius: 18px;
+    color: #cbd5e1;
+    padding: 0.95rem;
+  }
+}
+
+@media (max-width: 920px) {
+  .admin-login {
+    grid-template-columns: 1fr;
+  }
+}

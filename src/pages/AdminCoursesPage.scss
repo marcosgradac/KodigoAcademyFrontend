@@ -1,0 +1,40 @@
+.admin-courses {
+  &__header {
+    align-items: center;
+    display: flex;
+    gap: 1rem;
+    justify-content: space-between;
+    margin-bottom: 1.5rem;
+
+    h2 {
+      font-size: clamp(2.2rem, 4vw, 4rem);
+    }
+  }
+
+  &__table {
+    background: rgba(17, 28, 46, 0.92) !important;
+    border: 1px solid rgba(148, 163, 184, 0.14);
+    border-radius: 28px !important;
+    overflow-x: auto;
+    padding: 1rem;
+
+    strong,
+    small {
+      display: block;
+    }
+
+    small {
+      color: #94a3b8;
+      line-height: 1.5;
+      margin-top: 0.3rem;
+      max-width: 520px;
+    }
+  }
+}
+
+@media (max-width: 720px) {
+  .admin-courses__header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
